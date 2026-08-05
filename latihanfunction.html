@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>latihan function</h2>
+    <label>Masukan Nama</label><br>
+    <input type="text" id="nama" placeholder="Masukan Nama"><br>
+    <button onclick="sapa()">Sapa</button>
+    <script>
+        function sapa() {
+            let nama = document.getElementById("nama").value;
+            if(nama == ""){
+                alert("Silahkan isi nama antum")
+            }else{
+                alert("Halo nama ane " + nama + " Welcome to JS World")
+            }
+        }
+    </script>
+</body>
+</html>
